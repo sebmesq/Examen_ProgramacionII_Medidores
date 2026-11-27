@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Control de Medidores</string>
+    <string name="titulo_listado">Mediciones Registradas</string>
+    <string name="titulo_formulario">Nueva Lectura</string>
+    <string name="etiqueta_tipo_medidor">Tipo de servicio</string>
+    <string name="servicio_agua">Agua</string>
+    <string name="servicio_luz">Luz</string>
+    <string name="servicio_gas">Gas</string>
+    <string name="etiqueta_lectura">Lectura del medidor</string>
+    <string name="etiqueta_fecha">Fecha de lectura</string>
+    <string name="boton_guardar">Registrar medición</string>
+    <string name="sin_mediciones">Aún no hay mediciones registradas.</string>
+    <string name="error_lectura_vacia">Ingresa una lectura válida.</string>
+    <string name="error_fecha_vacia">Ingresa una fecha de lectura.</string>
+</resources>
